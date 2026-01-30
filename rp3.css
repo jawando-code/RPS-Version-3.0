@@ -1,0 +1,192 @@
+
+@import url('css/clash-display.css');
+
+
+
+
+/* font-family: ClashDisplay-Extralight;
+font-family: ClashDisplay-Light;
+font-family: ClashDisplay-Regular;
+font-family: ClashDisplay-Medium;
+font-family: ClashDisplay-Semibold;
+font-family: ClashDisplay-Bold;
+font-family: ClashDisplay-Variable; */
+
+
+
+body{
+    background-color: peachpuff;
+
+}
+h1{
+        border-radius: 48px; 
+    /* background-color: rgb(224, 202, 142); */
+    text-align: right;
+    color: black;
+    font-size: 60px;
+    font-family: ClashDisplay-Light; 
+    padding-bottom:4px;
+}
+
+
+.display-container{
+    display: flex;
+    justify-content: center;
+    align-items:space-between;
+    gap:12px;
+  
+}
+p{
+    text-align: center;
+}
+.play{
+    writing-mode: vertical-rl;
+    text-align: left;
+}
+.score{
+    display: flex;
+    flex-direction: column;
+    gap:0px;
+}
+.human-display,
+.computer-display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: ClashDisplay-Semibold;
+    background-color: rgb(251, 251, 251);
+    width: 240px;
+    height:120px;
+
+    border-radius:240px;
+    font-size: 96px;
+    color: rgb(0, 0, 0);  
+}
+
+.round{
+    /* display:inline-block;
+    flex-direction:column; */
+    
+    writing-mode: vertical-lr;
+    
+    text-align: center;
+    width: 120px;
+    height: 528px;
+    font-family: ClashDisplay-Semibold;
+    background-color: rgb(251, 251, 251);
+    border-radius:240px;
+    font-size: 96px;
+    color: rgb(0, 0, 0);
+}
+
+.message{
+    display: flex;
+    font-family: ClashDisplay-Regular;
+    border-color: 4px solid black;
+    width: 480px;
+    height: 480px;
+    background-color: aliceblue;
+    font-size: 24px;
+    margin: 48px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 120px;
+}
+.top-display{
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 120px;
+    width:540px;
+    border-radius:120px 120px 0 0; ;
+    background-color: rgb(226, 213, 221);
+}
+
+.circle-container{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction:column;
+}
+.button-ui{
+    display: flex;
+    justify-content:flex-start;
+   
+    width: 540px;
+    gap: 2px;
+}
+.selectpara{
+    text-align:center;
+    font-size: 36px;
+    padding: 0px;
+}
+hr{
+    background-color: rgb(0, 0, 0);
+    height: 1.5px;    
+    /* width: 50%vw;
+    border-radius:12px; */
+    border:none;
+}
+p{
+    font-family:ClashDisplay-Medium;
+    font-size:24px;
+}
+
+button{
+    
+    font-family: ClashDisplay-Semibold;
+    
+    text-align: center;
+    width: 240px;
+    height: 120px;
+    font-size: 36px;
+    text-align:center;
+    background-color:rgb(218, 140, 84);
+    border-radius: 240px;
+    padding:0px;
+    
+}
+#rock,
+#paper,
+#scissors{
+     font-family: ClashDisplay-Semibold;
+    writing-mode: vertical-rl;
+    text-align: center;
+    width: 120px;
+    height: 528px;
+    font-size: 96px;
+    text-align:center;
+    background-color:rgb(218, 140, 84);
+    border-radius: 240px;
+    padding:0px;
+    margin:12px;
+}
+#scissors{
+
+background-color:rgb(162, 160, 176);
+
+}
+
+#paper{
+background-color: rgb(111, 106, 162);
+    
+}
+
+#rock{
+    background-color: rgb(125, 165, 131);
+}
+
+br{
+    height: 12px;
+}
+
+.vertical-line{
+    width: 2px;
+    height: 100vh;
+    margin: 0 00px;
+    background-color: black;
+
+}
